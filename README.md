@@ -6,7 +6,7 @@ Revisar estado
 -git status
 
 Agregar todos los archivo a capa staging
--git add. 
+-git add . 
 
 Hacer commit con comentario
 -git commit -m "#Comentario#"
